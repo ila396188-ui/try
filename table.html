@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таблиці</title>
+    <style>
+    body {
+    background-color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+.p {
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    font-size: 50px;
+    color: #f2f2f2;
+    background-color: black;
+}
+
+table {
+    border: 5px double black;
+    font-size: 24px;
+    width: 50%;
+    margin: 20px auto;
+    border-collapse: separate;
+}
+
+th, td {
+    border: 1px solid black;
+    width: 25%;
+    height: 1cm;
+    text-align: center;
+}
+
+tr:hover {
+    background-color: lightgray;
+}
+
+td:hover {
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.2em;
+    background-image: url("https://onlinegiftools.com/images/examples-onlinegiftools/rotating-rainbow-colors-grayscale.gif");
+}
+
+tr:nth-child(odd) {
+    background-color: lightgray;
+}
+
+tr:nth-child(even) {
+    background-color: grey;
+}
+
+.s1 {
+    color: green;
+    vertical-align: bottom;
+    text-align: right;
+}
+
+.caption {
+    font-size: 1.2em;
+    text-transform: uppercase;
+    background: linear-gradient(to right, black, white, black);
+    color: rgb(0, 0, 0);
+} </style>
+</head>
+<body>
+   <p class="p">Ми вивчаємо роботу з таблицями</p>
+   <table>
+    <caption class="caption">HTML colors table</caption>
+    <thead>
+        <tr>
+            <th colspan="2">Color+Name</th>
+            <th>Hex</th>
+            <th>RGB</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="background-color: black;"></td>
+            <td>Black</td>
+            <td>#000000</td>
+            <td>(0, 0, 0)</td>
+        </tr>   
+        <tr>
+            <td style="background-color: red;"></td>
+            <td>Red</td>
+            <td>#FF0000</td>
+            <td>(255, 0, 0)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: green;"></td>
+            <td>Green</td>
+            <td>#00FF00</td>
+            <td>(0, 255, 0)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: blue;"></td>
+            <td>Blue</td>
+            <td>#0000FF</td>
+            <td>(0, 0, 255)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: yellow;"></td>
+            <td>Yellow</td>
+            <td>#FFFF00</td>
+            <td>(255, 255, 0)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: aqua;"></td>
+            <td>Aqua</td>
+            <td>#00FFFF</td>
+            <td>(0, 255, 255)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: fuchsia;"></td>
+            <td>Fuchsia</td>
+            <td>#FF00FF</td>
+            <td>(255, 0, 255)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: teal;"></td>
+            <td>Teal</td>
+            <td>#008080</td>
+            <td>(0, 128, 128)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: olive;"></td>
+            <td>Olive</td>
+            <td>#808000</td>
+            <td>(128, 128, 0)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: Purple;"></td>
+            <td>Purple</td>
+            <td>#800080</td>
+            <td>(128, 0, 128)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: grey;"></td>
+            <td>Grey</td>
+            <td>#808080</td>
+            <td>(128, 128, 128)</td>
+        </tr> 
+                <tr>
+            <td style="background-color: white;"></td>
+            <td>White</td>
+            <td>#FFFFFF</td>
+            <td>(255, 255, 255)</td>
+        </tr> 
+    </tbody>
+   </table>
+</body>
+</html>

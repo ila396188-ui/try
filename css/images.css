@@ -1,0 +1,52 @@
+body{
+    background: #2f2f2f;
+    background-image: url("https://images.hitpaw.com/topics/gif-tips/duck-transparent-gif.gif");
+    background-size: 200px;
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-attachment: fixed;
+}   
+p{
+    font-size: 0.8in;
+    color: whitesmoke;
+    background-image: url("https://images.wallpaperscraft.com/image/single/texture_black_background_153526_1600x900.jpg");
+    background-size: cover;
+}
+div{
+    width: 400px;
+    height: 400px;
+    margin: 30px;
+}
+#d1{
+    background-image: url("https://cdn.vectorstock.com/i/500p/18/62/cute-cartoon-goose-vector-581862.jpg");
+    background-size: cover;
+    border: 30px groove #fff;
+}
+#d2{
+    border: 30px;
+    border-style: solid;
+    border-image: linear-gradient(white, yellow) 30;
+    background-image: url("https://s.pfst.net/2024.05/814068566708010ec1a3402bb431829d22825395b9e51_m.jpg");
+    background-size: cover;
+}
+
+img{
+    margin: auto;
+    display: flex;
+}
+
+#img1{
+    width: 50%;
+    margin-bottom:50%;
+    border-radius: 50%;
+    box-shadow: 10px 10px 50px yellow;
+
+}
+
+#img2{
+    width: 400px;
+     border-width: 30px;
+    border-style: solid;
+    border-image: repeating-linear-gradient(45deg,white 10%,yellow 20%) 30;
+    box-shadow: yellow 0px 0px 0px 2px inset, rgb(255, 255, 255) 10px -10px 0px -3px, rgb(147, 158, 45) 10px -10px, rgb(255, 255, 255) 20px -20px 0px -3px, rgb(255, 217, 19) 20px -20px, rgb(255, 255, 255) 30px -30px 0px -3px, rgb(224, 255, 85) 30px -30px, rgb(255, 255, 255) 40px -40px 0px -3px, rgb(244, 255, 85) 40px -40px;
+}

@@ -1,0 +1,167 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body{
+    margin: 0;
+}
+
+header{
+    height: 250px;
+    background: linear-gradient(135deg, #a43820, #693d3d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid 2px #46211a;
+    box-shadow: 0 4px 10px #46211a55;
+}
+nav{
+    background: linear-gradient(160deg, #693d3d, #46211a);
+    width: 20%;
+    float: left;
+    border: solid 2px #46211a;
+}
+
+main{
+    background: linear-gradient(145deg, #c56846, #ba5536);
+    width: 60%;
+    float: left;
+    border: solid 2px #46211a;
+}
+
+aside{
+    background: linear-gradient(160deg, #693d3d, #46211a);
+    width: 20%;
+    float: right;
+    border: solid 2px #46211a;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding-bottom: 8px;
+}
+footer{
+    height: 250px;
+    background: linear-gradient(135deg, #46211a, #693d3d);
+    text-align: center;
+    clear: both;
+    box-shadow: 0 -4px 10px #46211a55;
+}
+h1,h2,h3{
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    color: #46211a;
+}
+p{
+    margin: 14px 10px;
+    padding: 12px;
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.6;
+    border: dashed 2px #693d3d;
+    border-radius: 10px;
+    background-color: #f3e7d3;
+    color: #46211a;
+}
+
+.bgvideo{
+	width: 100%;
+	height: 100%;
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.bgvideo video{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	object-fit: cover;
+	z-index: 1;
+}
+h1{
+	z-index: 2;
+	color: #f3e7d3;
+    font-size: 4vw;
+    font-family: cursive;
+    font-weight: 700;
+    text-shadow: 2px 3px 6px #46211a;
+}
+
+nav h2,
+aside h2{
+    color: #f3e7d3;
+}
+
+footer h2{
+    color: #f3e7d3;
+}
+
+.button-78 {
+    display: block;
+    margin: 8px;
+    padding: 12px 14px;
+    color: #fff8ed;
+    background: linear-gradient(135deg, #f08a3c, #c94324);
+    border: 1px solid rgb(255 255 255 / 28%);
+    border-radius: 12px;
+    box-shadow: 0 4px 0 #77341f, 0 7px 14px rgb(30 12 6 / 22%);
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+}
+
+.button-78:hover {
+    filter: brightness(1.12);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #77341f, 0 10px 18px rgb(30 12 6 / 25%);
+}
+
+.button-78:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #77341f, 0 3px 8px rgb(30 12 6 / 20%);
+}
+
+.button-78:focus-visible {
+    outline: 3px solid #ffd18c;
+    outline-offset: 3px;
+}
+
+/* ФУТЕР — нижня частина сайту */
+.footer-row {
+    display: flex;       /* Три блоки в один ряд */
+    flex-wrap: wrap;     /* На вузькому екрані блоки переносяться */
+}
+
+.footer-block {
+    flex: 1 1 220px;     /* Блоки однакові, але можуть звужуватися */
+    background-color: #693d3d;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 10px;
+}
+
+.footer-block p {
+    border: none;        /* Прибираємо рамки звичайних абзаців */
+    font-size: 18px;
+    text-align: left;
+    margin: 12px 0;
+}
+
+.footer-block a {
+    color: #693d3d;
+}
+
+@media only screen and (max-width:800px){
+  nav,main,aside{
+    width: 100%;
+  }
+}

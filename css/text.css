@@ -1,0 +1,76 @@
+body{
+    background-color: #f5f5f5;
+    font-family:arial, sans-serif;
+}
+
+h1{
+line-height: 1.375;
+line-width: 400;
+text-align: center;
+letter-spacing: 2px;
+color: blue;
+}
+
+h2{
+  color: green;
+}
+
+p{
+    text-align: justify;
+    font-family: sans-serif;
+    line-height: 24px;
+}
+
+.fr{
+    border: solid darkgray 1px;
+    float: right;
+    padding: 5px;
+}
+
+.fr img{
+    width: 200px;
+}
+
+.fl{
+    border: solid darkgray 1px;
+    float: left;
+    padding: 5px;
+}
+.fl img{
+    width: 200px;
+}
+
+h3{
+   
+}
+
+h4{
+    
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+text-decoration: underline;
+text-decoration-style: none;
+}
+
+a:active{
+
+}
+
+a:visited{
+    color: darkblue;
+}
+
+.back-to-top-icon{
+    width: 1em;
+    height: 1em;
+    vertical-align: middle;
+}

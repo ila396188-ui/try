@@ -1,0 +1,101 @@
+body {  
+    background-color: lightgreen;
+   
+}
+p{
+    font-size: 24px;
+}
+.p1{
+    color: #1100ff;
+    background-color: yellow;
+}
+.p2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+.p3 {
+    font-family: Verdana, Helvetica, sans-serif;
+}
+.p4 {
+    font-family: cursive, serif;
+}
+.p5 {
+    font-family: monospace, sans-serif;
+}
+.p6 {
+    font-family: "Great Vibes", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+.p7 {
+  font-family: "Pattaya", sans-serif;
+  font-weight: 400;
+  font-style: normal;   
+}
+.p8 {
+   font-family: "Rubik Bubbles", system-ui;
+  font-weight: 400;
+  font-style: normal;  
+}
+.p9 {
+    font-family: "Rubik Beastly", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+.p10 {
+    font-family: "Comforter", cursive;
+    font-weight: 700;
+    font-style: normal;
+}
+.p11{
+    text-decoration: underline;
+
+}
+.p12{
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: red;
+}
+.p13{
+    text-decoration: underline;
+    text-decoration-style: dashed;
+    text-decoration-color: blue;
+}
+.p14{
+    text-shadow:green 5px -3px;
+}
+.p15{
+    text-shadow: 2px 2px 5px red;
+    text-emphasis: filled double-circle #ffb703;
+}
+.s1{
+    font-size: 2em;
+    font-family: "Rubik Beastly", system-ui;
+    color: red;
+     text-shadow: 2px 2px 5px rgb(144, 253, 2);
+     color: rgb(37, 104, 109);
+}
+.s2{
+    font-weight: 700;
+    font-style: italic;
+    color: blue
+}
+.s3{
+    text-emphasis: filled rgb(104, 6, 6);
+}
+
+.p16 {
+    font-size: 22px;
+    color: darkslategray;
+    text-emphasis: circle rgb(210, 80, 0);
+}
+.s4 {
+   text-emphasis: "6";
+}
+.s5 {
+    text-emphasis: "7";
+}
+.s6 {
+    text-color: orange;
+    text-emphasis: filled circle #ffa500;
+}
